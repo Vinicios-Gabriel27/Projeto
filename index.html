@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌊 Monitor da Fauna Marinha</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="spinner-container">
+            <div class="spinner">
+                <div class="wave"></div>
+                <div class="wave"></div>
+                <div class="wave"></div>
+            </div>
+            <h2>🌊 Carregando Monitor da Fauna Marinha</h2>
+            <p>Preparando dados científicos...</p>
+        </div>
+    </div>
+
+    <div class="header">
+        <div class="container">
+            <h1>🌊 Monitor da Fauna Marinha</h1>
+            <p>Explore a biodiversidade dos oceanos com dados científicos em tempo real</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="search-section">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="🔍 Digite o nome de uma espécie marinha...">
+                <button id="searchButton">Buscar</button>
+            </div>
+            
+            <div class="category-buttons">
+                <button class="category-btn active" data-category="all">🌊 Todas</button>
+                <button class="category-btn" data-category="peixes">🐟 Peixes</button>
+                <button class="category-btn" data-category="mamiferos">🐳 Mamíferos</button>
+                <button class="category-btn" data-category="repteis">🐢 Répteis</button>
+                <button class="category-btn" data-category="cefalopodes">🐙 Cefalópodes</button>
+                <button class="category-btn" data-category="crustaceos">🦀 Crustáceos</button>
+                <button class="category-btn" data-category="moluscos">🦪 Moluscos</button>
+                <button class="category-btn" data-category="outros">⭐ Outros</button>
+            </div>
+        </div>
+
+        <div class="species-counter">
+            <span id="species-count">0</span> espécies encontradas
+        </div>
+
+        <div id="species-container">
+            <!-- Os cards das espécies serão inseridos aqui pelo JavaScript -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
